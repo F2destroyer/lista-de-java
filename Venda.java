@@ -32,17 +32,15 @@ public class Venda {
             return false;
         }
         if (this.item1 == null) {
-            this.item1 = newItem;
+            this.item1 = new Item(newItem.getProduto(), newItem.getQuantidade());
             calculaTotal();
             return true;
         }
         if (this.item2 == null) {
-            this.item2 = newItem;
+            this.item2 = new Item(newItem.getProduto(), newItem.getQuantidade());
             calculaTotal();
             return true;
         }
-        System.out.println("os dois objetos estao inicializados");
-        System.out.println("<<< isso aqui eh pra dar false");
         return false;
     }
     public boolean removeItem(int posicao){
